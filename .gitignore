@@ -1,0 +1,8 @@
+__pycache__/
+config.json
+progress.json
+*.xlsx
+output/
+.venv/
+venv/
+*.log
